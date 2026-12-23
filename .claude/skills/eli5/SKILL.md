@@ -1,6 +1,6 @@
 ---
 name: eli5
-description: "Explain any topic, code, concept, or error tailored to a specific audience's level of understanding. Use this skill whenever the user says 'explain like I am', 'ELI5', 'explain this to my', 'break this down for', 'dumb it down', 'simplify this for', or asks you to explain something to a specific person or audience type (e.g., 'explain this to a manager', 'how would I explain this to my mom', 'make this understandable for a 5th grader'). Also trigger when the user mentions wanting to understand something at a particular level, or asks for an explanation targeting a non-technical audience. Even partial matches like 'explain to my wife' or 'tell my boss' should trigger this skill."
+description: "Explain a topic, piece of code, concept, or error at the level of a named audience: an age, a school level, a job role, or a family member or friend. Use when the user asks for an explanation aimed at a particular person or kind of reader, including a request to simplify something for a non-technical audience, or says ELI5."
 ---
 
 # Explain Like I Am... (ELI5)
@@ -49,16 +49,7 @@ Parse the user's request to determine who the explanation is for. The audience f
 
 If the audience isn't explicitly stated, default to "Age 5" (classic ELI5).
 
-## Step 2: Read the Source Material
-
-Before explaining, make sure you fully understand what needs to be explained. This could be:
-- **Code**: Read the relevant code files. Understand what the code does at a high level before translating.
-- **A concept**: Break it into its core components.
-- **An error message**: Understand the root cause, not just the surface text.
-- **A technical document**: Extract the key points that matter.
-- **Anything else**: Identify the essential "what" and "why."
-
-## Step 3: Craft the Explanation
+## Step 2: Craft the Explanation
 
 Follow these principles, scaled to the audience:
 
